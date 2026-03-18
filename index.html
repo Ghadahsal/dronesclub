@@ -2,7 +2,7 @@
 <html lang="ar" dir="rtl">
 <head>
   <meta charset="UTF-8"/>
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0"/>
   <title>نادي الدرونز | الجامعة السعودية الإلكترونية</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;900&family=Rajdhani:wght@600;700&display=swap" rel="stylesheet">
@@ -11,81 +11,79 @@
     *,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
     html{scroll-behavior:smooth;}
     body{font-family:'Cairo',sans-serif;background:var(--bg);color:var(--text);overflow-x:hidden;}
-    body::before{content:'';position:fixed;inset:0;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.04'/%3E%3C/svg%3E");pointer-events:none;z-index:0;opacity:.3;}
 
     /* NAV */
-    nav{position:fixed;top:0;width:100%;z-index:200;display:flex;align-items:center;justify-content:space-between;padding:.9rem 2.5rem;background:rgba(6,9,15,.92);backdrop-filter:blur(18px);border-bottom:1px solid var(--border);}
+    nav{position:fixed;top:0;width:100%;z-index:200;display:flex;align-items:center;justify-content:space-between;padding:.9rem 2.5rem;background:rgba(6,9,15,.95);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);border-bottom:1px solid var(--border);}
     .nav-logo{display:flex;align-items:center;gap:.6rem;font-family:'Rajdhani',sans-serif;font-size:1.3rem;font-weight:700;color:var(--accent);letter-spacing:2px;text-decoration:none;}
     .nav-logo svg{width:30px;height:30px;}
     .nav-links{display:flex;gap:1.4rem;list-style:none;}
     .nav-links a{color:var(--muted);text-decoration:none;font-size:.8rem;font-weight:600;transition:color .2s;}
     .nav-links a:hover{color:var(--accent);}
-    .nav-join{background:linear-gradient(135deg,var(--accent2),var(--accent));color:#fff;border:none;border-radius:8px;padding:.5rem 1.2rem;font-family:'Cairo',sans-serif;font-size:.85rem;font-weight:700;cursor:pointer;text-decoration:none;transition:all .2s;}
+    .nav-join{background:linear-gradient(135deg,var(--accent2),var(--accent));color:#fff;border:none;border-radius:8px;padding:.5rem 1.2rem;font-family:'Cairo',sans-serif;font-size:.85rem;font-weight:700;cursor:pointer;text-decoration:none;transition:all .2s;display:inline-block;}
     .nav-join:hover{transform:translateY(-2px);box-shadow:var(--glow);}
 
     /* HERO */
     .hero{min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:7rem 1.5rem 4rem;position:relative;overflow:hidden;}
     .hero::after{content:'';position:absolute;inset:0;background-image:linear-gradient(rgba(0,200,255,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(0,200,255,.035) 1px,transparent 1px);background-size:55px 55px;animation:gridMove 25s linear infinite;}
     @keyframes gridMove{from{background-position:0 0}to{background-position:55px 55px}}
-    .hero-glow{position:absolute;width:700px;height:700px;border-radius:50%;background:radial-gradient(circle,rgba(0,85,204,.18) 0%,transparent 70%);top:50%;left:50%;transform:translate(-50%,-50%);pointer-events:none;}
+    .hero-glow{position:absolute;width:600px;height:600px;border-radius:50%;background:radial-gradient(circle,rgba(0,85,204,.18) 0%,transparent 70%);top:50%;left:50%;transform:translate(-50%,-50%);pointer-events:none;}
     .hero-content{position:relative;z-index:2;max-width:780px;}
-    .hero-badge{display:inline-block;padding:.3rem 1.1rem;border:1px solid var(--accent);border-radius:999px;font-size:.72rem;color:var(--accent);letter-spacing:2px;text-transform:uppercase;margin-bottom:1.5rem;animation:fadeUp .6s ease both;}
-    .hero h1{font-size:clamp(2.5rem,7vw,5rem);font-weight:900;line-height:1.1;background:linear-gradient(135deg,#fff 30%,var(--accent));-webkit-background-clip:text;-webkit-text-fill-color:transparent;animation:fadeUp .7s .1s ease both;}
-    .hero-tagline{font-size:1.05rem;color:var(--accent);font-weight:600;margin:.6rem 0 .8rem;animation:fadeUp .7s .15s ease both;}
-    .hero-sub{font-size:.97rem;color:var(--muted);max-width:600px;margin:0 auto 2rem;line-height:1.9;animation:fadeUp .7s .2s ease both;}
-    .hero-btns{display:flex;gap:1rem;justify-content:center;flex-wrap:wrap;animation:fadeUp .7s .3s ease both;}
-    .btn{padding:.75rem 1.8rem;border-radius:8px;font-family:'Cairo',sans-serif;font-size:.93rem;font-weight:700;cursor:pointer;text-decoration:none;transition:all .22s;display:inline-block;}
+    .hero-badge{display:inline-block;padding:.3rem 1.1rem;border:1px solid var(--accent);border-radius:999px;font-size:.72rem;color:var(--accent);letter-spacing:2px;text-transform:uppercase;margin-bottom:1.5rem;}
+    .hero h1{font-size:clamp(2.2rem,7vw,5rem);font-weight:900;line-height:1.1;background:linear-gradient(135deg,#fff 30%,var(--accent));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;margin-bottom:.6rem;}
+    .hero-tagline{font-size:1rem;color:var(--accent);font-weight:600;margin-bottom:.8rem;}
+    .hero-sub{font-size:.95rem;color:var(--muted);max-width:600px;margin:0 auto 2rem;line-height:1.9;}
+    .hero-btns{display:flex;gap:1rem;justify-content:center;flex-wrap:wrap;}
+    .btn{padding:.75rem 1.8rem;border-radius:8px;font-family:'Cairo',sans-serif;font-size:.9rem;font-weight:700;cursor:pointer;text-decoration:none;transition:all .22s;display:inline-block;text-align:center;}
     .btn-primary{background:linear-gradient(135deg,var(--accent2),var(--accent));color:#fff;border:none;box-shadow:var(--glow);}
-    .btn-primary:hover{transform:translateY(-2px);box-shadow:0 0 38px rgba(0,200,255,.4);}
+    .btn-primary:hover{transform:translateY(-2px);}
     .btn-outline{background:transparent;border:1px solid var(--border);color:var(--text);}
     .btn-outline:hover{border-color:var(--accent);color:var(--accent);}
-    .btn-sm{padding:.5rem 1.3rem;font-size:.82rem;}
-    .drone-wrap{position:relative;z-index:2;margin-top:3.5rem;animation:float 4s ease-in-out infinite,fadeUp .8s .4s ease both;}
-    @keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-18px)}}
-    .stat-strip{position:relative;z-index:2;margin-top:3rem;display:flex;gap:2.5rem;justify-content:center;flex-wrap:wrap;animation:fadeUp .8s .5s ease both;}
+    .btn-sm{padding:.5rem 1.2rem;font-size:.8rem;}
+    .drone-wrap{position:relative;z-index:2;margin-top:3rem;animation:float 4s ease-in-out infinite;}
+    @keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-16px)}}
+    .stat-strip{position:relative;z-index:2;margin-top:2.5rem;display:flex;gap:2rem;justify-content:center;flex-wrap:wrap;}
     .stat-item{text-align:center;}
-    .stat-num{font-family:'Rajdhani',sans-serif;font-size:1.9rem;font-weight:700;color:var(--accent);display:block;}
-    .stat-lbl{font-size:.76rem;color:var(--muted);}
+    .stat-num{font-family:'Rajdhani',sans-serif;font-size:1.8rem;font-weight:700;color:var(--accent);display:block;}
+    .stat-lbl{font-size:.75rem;color:var(--muted);}
 
     /* SHARED */
-    section{padding:6rem 1.5rem;position:relative;}
+    section{padding:5rem 1.5rem;}
     .container{max-width:1100px;margin:0 auto;}
     .section-label{font-size:.71rem;color:var(--accent);letter-spacing:3px;text-transform:uppercase;margin-bottom:.4rem;}
-    .section-title{font-size:clamp(1.65rem,3.5vw,2.3rem);font-weight:900;margin-bottom:.8rem;}
-    .section-desc{color:var(--muted);line-height:1.85;font-size:.94rem;max-width:620px;}
-    .divider{width:44px;height:3px;background:linear-gradient(90deg,var(--accent2),var(--accent));border-radius:99px;margin:1rem 0 2.5rem;}
-    @keyframes fadeUp{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
-    .reveal{opacity:0;transform:translateY(28px);transition:opacity .6s,transform .6s;}
-    .reveal.visible{opacity:1;transform:none;}
+    .section-title{font-size:clamp(1.6rem,3.5vw,2.3rem);font-weight:900;margin-bottom:.8rem;}
+    .section-desc{color:var(--muted);line-height:1.85;font-size:.93rem;max-width:620px;}
+    .divider{width:44px;height:3px;background:linear-gradient(90deg,var(--accent2),var(--accent));border-radius:99px;margin:1rem 0 2rem;}
+
+    /* REVEAL - Safari compatible */
+    .reveal{opacity:0;-webkit-transform:translateY(24px);transform:translateY(24px);-webkit-transition:opacity .7s ease,-webkit-transform .7s ease;transition:opacity .7s ease,transform .7s ease;}
+    .reveal.visible{opacity:1;-webkit-transform:translateY(0);transform:translateY(0);}
+
+    /* BRANCHES */
+    .branches-strip{background:var(--bg);border-top:1px solid var(--border);border-bottom:1px solid var(--border);padding:1.5rem;}
+    .branches-inner{max-width:1100px;margin:0 auto;display:flex;align-items:center;gap:1.5rem;flex-wrap:wrap;}
+    .branches-label{font-size:.71rem;color:var(--accent);letter-spacing:2px;text-transform:uppercase;white-space:nowrap;}
+    .branches-list{display:flex;gap:.6rem;flex-wrap:wrap;}
+    .branch-tag{padding:.28rem .85rem;background:var(--card);border:1px solid var(--border);border-radius:999px;font-size:.76rem;color:var(--text);}
+    .branch-tag.active{border-color:var(--accent);color:var(--accent);background:rgba(0,200,255,.06);}
 
     /* ABOUT */
     #about{background:var(--surface);}
-    .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:4rem;align-items:start;}
+    .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:start;}
     .vm-grid{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-top:1.5rem;}
-    .vm-card{background:var(--card);border:1px solid var(--border);border-radius:14px;padding:1.3rem;position:relative;overflow:hidden;}
+    .vm-card{background:var(--card);border:1px solid var(--border);border-radius:14px;padding:1.2rem;position:relative;overflow:hidden;}
     .vm-card::before{content:'';position:absolute;top:0;left:0;right:0;height:3px;background:linear-gradient(90deg,var(--accent2),var(--accent));}
     .vm-label{font-size:.69rem;color:var(--accent);letter-spacing:2px;text-transform:uppercase;margin-bottom:.4rem;}
-    .vm-text{font-size:.85rem;color:var(--muted);line-height:1.75;}
-    .values-grid{display:grid;grid-template-columns:1fr 1fr;gap:.85rem;}
-    .value-chip{background:var(--card);border:1px solid var(--border);border-radius:10px;padding:.85rem;display:flex;align-items:flex-start;gap:.65rem;transition:border-color .2s;}
-    .value-chip:hover{border-color:var(--accent);}
-    .value-icon{font-size:1.25rem;flex-shrink:0;margin-top:.1rem;}
-    .value-title{font-weight:700;font-size:.86rem;}
-    .value-text{font-size:.77rem;color:var(--muted);margin-top:.12rem;line-height:1.5;}
-
-    /* BRANCHES STRIP */
-    .branches-strip{background:var(--bg);border-top:1px solid var(--border);border-bottom:1px solid var(--border);padding:2rem 1.5rem;}
-    .branches-inner{max-width:1100px;margin:0 auto;display:flex;align-items:center;gap:2rem;flex-wrap:wrap;}
-    .branches-label{font-size:.72rem;color:var(--accent);letter-spacing:2px;text-transform:uppercase;white-space:nowrap;}
-    .branches-list{display:flex;gap:.75rem;flex-wrap:wrap;}
-    .branch-tag{padding:.3rem .9rem;background:var(--card);border:1px solid var(--border);border-radius:999px;font-size:.78rem;color:var(--text);transition:border-color .2s;}
-    .branch-tag:hover{border-color:var(--accent);}
-    .branch-tag.active{border-color:var(--accent);color:var(--accent);background:rgba(0,200,255,.06);}
+    .vm-text{font-size:.84rem;color:var(--muted);line-height:1.75;}
+    .values-grid{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;}
+    .value-chip{background:var(--card);border:1px solid var(--border);border-radius:10px;padding:.8rem;display:flex;align-items:flex-start;gap:.65rem;}
+    .value-icon{font-size:1.2rem;flex-shrink:0;margin-top:.1rem;}
+    .value-title{font-weight:700;font-size:.85rem;}
+    .value-text{font-size:.76rem;color:var(--muted);margin-top:.1rem;line-height:1.5;}
 
     /* TEAM */
     #team{background:var(--bg);}
     .org-top{display:flex;justify-content:center;margin-bottom:1.5rem;}
-    .org-supervisor{background:linear-gradient(135deg,rgba(0,85,204,.25),rgba(0,200,255,.08));border:1.5px solid var(--accent);border-radius:16px;padding:1.1rem 2.5rem;text-align:center;min-width:240px;position:relative;}
+    .org-supervisor{background:linear-gradient(135deg,rgba(0,85,204,.25),rgba(0,200,255,.08));border:1.5px solid var(--accent);border-radius:16px;padding:1.1rem 2.5rem;text-align:center;min-width:220px;position:relative;}
     .org-supervisor::after{content:'';position:absolute;bottom:-1.5rem;left:50%;transform:translateX(-50%);width:2px;height:1.5rem;background:var(--border);}
     .org-connector{height:1.5rem;display:flex;align-items:flex-end;justify-content:center;}
     .org-connector::before{content:'';display:block;width:55%;height:2px;background:var(--border);}
@@ -95,109 +93,111 @@
     .f-line-r{position:absolute;top:-1.5rem;right:25%;width:2px;height:1.5rem;background:var(--border);}
     .vp-row{display:flex;justify-content:center;margin-bottom:2rem;position:relative;}
     .vp-row::before{content:'';position:absolute;top:-1.5rem;left:50%;transform:translateX(-50%);width:2px;height:1.5rem;background:var(--border);}
-    .org-card{background:var(--card);border:1px solid var(--border);border-radius:14px;padding:1.2rem 1.5rem;text-align:center;transition:transform .25s,border-color .25s,box-shadow .25s;}
-    .org-card:hover{transform:translateY(-5px);border-color:var(--accent);box-shadow:var(--glow);}
-    .org-avatar{width:56px;height:56px;border-radius:50%;background:linear-gradient(135deg,var(--accent2),var(--accent));display:flex;align-items:center;justify-content:center;font-size:1.4rem;font-weight:700;color:#fff;margin:0 auto .65rem;}
-    .org-badge{display:inline-block;padding:.17rem .6rem;border-radius:999px;font-size:.66rem;background:rgba(0,200,255,.1);color:var(--accent);margin-bottom:.28rem;}
-    .org-name{font-weight:700;font-size:.98rem;}
-    .org-role-lbl{font-size:.69rem;color:var(--accent);letter-spacing:1.5px;text-transform:uppercase;margin-bottom:.22rem;}
-    .org-email{font-size:.69rem;color:var(--muted);margin-top:.3rem;word-break:break-all;}
-    .committees-label{text-align:center;font-size:.71rem;color:var(--muted);letter-spacing:2px;text-transform:uppercase;margin-bottom:1rem;margin-top:.5rem;}
+    .org-card{background:var(--card);border:1px solid var(--border);border-radius:14px;padding:1.2rem 1.5rem;text-align:center;transition:transform .25s,border-color .25s;}
+    .org-card:hover{transform:translateY(-4px);border-color:var(--accent);}
+    .org-avatar{width:54px;height:54px;border-radius:50%;background:linear-gradient(135deg,var(--accent2),var(--accent));display:flex;align-items:center;justify-content:center;font-size:1.4rem;font-weight:700;color:#fff;margin:0 auto .65rem;}
+    .org-badge{display:inline-block;padding:.16rem .6rem;border-radius:999px;font-size:.65rem;background:rgba(0,200,255,.1);color:var(--accent);margin-bottom:.28rem;}
+    .org-name{font-weight:700;font-size:.96rem;}
+    .org-role-lbl{font-size:.68rem;color:var(--accent);letter-spacing:1.5px;text-transform:uppercase;margin-bottom:.2rem;}
+    .org-email{font-size:.69rem;color:var(--muted);margin-top:.3rem;}
+    .org-email a{color:var(--muted);text-decoration:none;}
+    .committees-label{text-align:center;font-size:.7rem;color:var(--muted);letter-spacing:2px;text-transform:uppercase;margin-bottom:1rem;margin-top:.5rem;}
     .committees-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;}
-    .committee-card{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:1.2rem;text-align:center;transition:border-color .2s,transform .2s;}
-    .committee-card:hover{border-color:var(--accent);transform:translateY(-4px);}
-    .committee-icon{font-size:1.7rem;margin-bottom:.45rem;}
-    .committee-name{font-weight:700;font-size:.87rem;}
-    .committee-desc{font-size:.73rem;color:var(--muted);margin-top:.28rem;line-height:1.5;}
+    .committee-card{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:1.1rem;text-align:center;transition:border-color .2s,transform .2s;}
+    .committee-card:hover{border-color:var(--accent);transform:translateY(-3px);}
+    .committee-icon{font-size:1.6rem;margin-bottom:.4rem;}
+    .committee-name{font-weight:700;font-size:.86rem;}
+    .committee-desc{font-size:.72rem;color:var(--muted);margin-top:.25rem;line-height:1.5;}
 
     /* ACTIVITIES */
     #activities{background:var(--surface);}
-    .activities-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(265px,1fr));gap:1.4rem;margin-top:2.5rem;}
-    .activity-card{background:var(--card);border:1px solid var(--border);border-radius:16px;overflow:hidden;transition:transform .25s,box-shadow .25s;}
-    .activity-card:hover{transform:translateY(-5px);box-shadow:var(--glow);}
+    .activities-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:1.3rem;margin-top:1.5rem;}
+    .activity-card{background:var(--card);border:1px solid var(--border);border-radius:16px;overflow:hidden;transition:transform .25s;}
+    .activity-card:hover{transform:translateY(-4px);}
     .activity-header{padding:1.2rem 1.4rem;display:flex;align-items:flex-start;gap:.9rem;border-bottom:1px solid var(--border);}
-    .activity-icon{font-size:1.85rem;flex-shrink:0;}
-    .activity-tag{display:inline-block;padding:.13rem .55rem;border-radius:999px;font-size:.63rem;background:rgba(0,200,255,.1);color:var(--accent);margin-bottom:.22rem;}
-    .activity-title{font-weight:700;font-size:.91rem;}
-    .activity-body{padding:1.1rem 1.4rem;font-size:.81rem;color:var(--muted);line-height:1.7;}
-    .activity-footer{padding:.75rem 1.4rem;border-top:1px solid var(--border);}
+    .activity-icon{font-size:1.8rem;flex-shrink:0;}
+    .activity-tag{display:inline-block;padding:.12rem .55rem;border-radius:999px;font-size:.62rem;background:rgba(0,200,255,.1);color:var(--accent);margin-bottom:.2rem;}
+    .activity-title{font-weight:700;font-size:.9rem;}
+    .activity-body{padding:1rem 1.4rem;font-size:.8rem;color:var(--muted);line-height:1.7;}
+    .activity-footer{padding:.7rem 1.4rem;border-top:1px solid var(--border);}
 
     /* TIMELINE */
     #timeline{background:var(--bg);}
-    .tl-list{margin-top:2.5rem;position:relative;padding-right:2.5rem;}
+    .tl-list{margin-top:2rem;position:relative;padding-right:2.5rem;}
     .tl-list::before{content:'';position:absolute;right:9px;top:0;bottom:0;width:2px;background:linear-gradient(to bottom,var(--accent2),var(--accent),transparent);}
-    .tl-item{position:relative;margin-bottom:2.2rem;padding-right:2.5rem;}
-    .tl-dot{position:absolute;right:-1px;top:5px;width:18px;height:18px;border-radius:50%;background:var(--accent);box-shadow:0 0 14px var(--accent);}
-    .tl-date{font-size:.71rem;color:var(--accent);letter-spacing:1px;margin-bottom:.2rem;}
-    .tl-title{font-weight:700;font-size:.96rem;}
-    .tl-desc{font-size:.81rem;color:var(--muted);margin-top:.28rem;line-height:1.65;}
-
-    /* NEWSLETTER */
-    #newsletter{background:var(--surface);}
-    .nl-grid{display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:start;}
-    .nl-card{background:var(--card);border:1px solid var(--border);border-radius:16px;overflow:hidden;margin-bottom:1rem;}
-    .nl-card-header{padding:1.1rem 1.4rem;background:linear-gradient(135deg,rgba(0,85,204,.15),rgba(0,200,255,.04));border-bottom:1px solid var(--border);display:flex;align-items:center;gap:.7rem;}
-    .nl-icon{font-size:1.35rem;}
-    .nl-title{font-weight:700;font-size:.93rem;}
-    .nl-body{padding:1.1rem 1.4rem;font-size:.83rem;color:var(--muted);line-height:1.7;}
-    .nl-pill{display:inline-block;padding:.18rem .75rem;border-radius:999px;font-size:.68rem;background:rgba(255,200,0,.08);color:#ffc800;border:1px solid rgba(255,200,0,.2);margin-top:.5rem;}
+    .tl-item{position:relative;margin-bottom:2rem;padding-right:2.5rem;}
+    .tl-dot{position:absolute;right:-1px;top:5px;width:17px;height:17px;border-radius:50%;background:var(--accent);}
+    .tl-date{font-size:.7rem;color:var(--accent);letter-spacing:1px;margin-bottom:.2rem;}
+    .tl-title{font-weight:700;font-size:.94rem;}
+    .tl-desc{font-size:.8rem;color:var(--muted);margin-top:.25rem;line-height:1.65;}
 
     /* JOIN */
-    #join{background:var(--bg);}
-    .join-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(285px,1fr));gap:1.4rem;margin-top:2.5rem;}
-    .join-card{background:var(--card);border:1px solid var(--border);border-radius:16px;padding:1.8rem;transition:transform .25s,border-color .25s,box-shadow .25s;position:relative;overflow:hidden;display:flex;flex-direction:column;}
+    #join{background:var(--surface);}
+    .join-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(275px,1fr));gap:1.3rem;margin-top:2rem;}
+    .join-card{background:var(--card);border:1px solid var(--border);border-radius:16px;padding:1.7rem;transition:transform .25s,border-color .25s;position:relative;overflow:hidden;display:flex;flex-direction:column;}
     .join-card::before{content:'';position:absolute;top:0;left:0;right:0;height:3px;background:linear-gradient(90deg,var(--accent2),var(--accent));opacity:0;transition:opacity .25s;}
-    .join-card:hover{transform:translateY(-5px);border-color:var(--accent);box-shadow:var(--glow);}
+    .join-card:hover{transform:translateY(-4px);border-color:var(--accent);}
     .join-card:hover::before{opacity:1;}
-    .join-icon{font-size:2rem;margin-bottom:.9rem;}
-    .join-title{font-weight:700;font-size:1.03rem;margin-bottom:.45rem;}
-    .join-desc{font-size:.83rem;color:var(--muted);line-height:1.7;margin-bottom:1.1rem;}
-    .join-benefits{list-style:none;margin-bottom:1.3rem;flex:1;}
-    .join-benefits li{font-size:.8rem;color:var(--muted);padding:.2rem 0;display:flex;align-items:center;gap:.45rem;}
+    .join-icon{font-size:1.9rem;margin-bottom:.85rem;}
+    .join-title{font-weight:700;font-size:1rem;margin-bottom:.4rem;}
+    .join-desc{font-size:.82rem;color:var(--muted);line-height:1.7;margin-bottom:1rem;}
+    .join-benefits{list-style:none;margin-bottom:1.2rem;flex:1;}
+    .join-benefits li{font-size:.79rem;color:var(--muted);padding:.18rem 0;display:flex;align-items:center;gap:.4rem;}
     .join-benefits li::before{content:'✓';color:var(--accent);font-weight:700;flex-shrink:0;}
-    .forms-note{margin-top:1.8rem;padding:1rem 1.4rem;background:rgba(0,200,255,.04);border:1px solid rgba(0,200,255,.12);border-radius:12px;font-size:.82rem;color:var(--muted);text-align:center;}
+    .forms-note{margin-top:1.5rem;padding:1rem 1.3rem;background:rgba(0,200,255,.04);border:1px solid rgba(0,200,255,.12);border-radius:12px;font-size:.81rem;color:var(--muted);text-align:center;}
 
     /* VOLUNTEER */
-    #volunteer{background:var(--surface);}
+    #volunteer{background:var(--bg);}
     .volunteer-grid{display:grid;grid-template-columns:1fr 1fr;gap:2.5rem;align-items:center;}
-    .vol-roles{display:grid;grid-template-columns:1fr 1fr;gap:.85rem;margin-top:1.5rem;}
-    .vol-role{background:var(--card);border:1px solid var(--border);border-radius:10px;padding:.85rem 1rem;display:flex;align-items:center;gap:.7rem;transition:border-color .2s;}
-    .vol-role:hover{border-color:var(--accent);}
-    .vol-icon{font-size:1.3rem;flex-shrink:0;}
-    .vol-name{font-weight:600;font-size:.86rem;}
+    .vol-roles{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:1.2rem;}
+    .vol-role{background:var(--card);border:1px solid var(--border);border-radius:10px;padding:.8rem 1rem;display:flex;align-items:center;gap:.65rem;}
+    .vol-icon{font-size:1.2rem;flex-shrink:0;}
+    .vol-name{font-weight:600;font-size:.84rem;}
 
     /* PARTNER */
-    #partner{background:var(--bg);}
+    #partner{background:var(--surface);}
     .partner-grid{display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:center;}
-    .partner-cards{display:flex;flex-direction:column;gap:1rem;margin-top:1.5rem;}
-    .partner-card{background:var(--card);border:1px solid var(--border);border-radius:14px;padding:1.3rem 1.5rem;display:flex;align-items:flex-start;gap:1rem;transition:border-color .2s,transform .2s;}
-    .partner-card:hover{border-color:var(--accent);transform:translateX(-4px);}
-    .partner-card-icon{font-size:1.8rem;flex-shrink:0;}
-    .partner-card-title{font-weight:700;font-size:.92rem;margin-bottom:.3rem;}
-    .partner-card-desc{font-size:.8rem;color:var(--muted);line-height:1.6;}
-    .partner-cta{background:linear-gradient(135deg,rgba(0,85,204,.12),rgba(0,200,255,.06));border:1px solid rgba(0,200,255,.2);border-radius:20px;padding:2.5rem;text-align:center;}
-    .partner-cta h3{font-size:1.4rem;font-weight:700;margin-bottom:.75rem;}
-    .partner-cta p{font-size:.88rem;color:var(--muted);line-height:1.75;margin-bottom:1.5rem;}
+    .partner-cards{display:flex;flex-direction:column;gap:.9rem;margin-top:1.2rem;}
+    .partner-card{background:var(--card);border:1px solid var(--border);border-radius:14px;padding:1.2rem 1.4rem;display:flex;align-items:flex-start;gap:.9rem;transition:border-color .2s;}
+    .partner-card:hover{border-color:var(--accent);}
+    .p-icon{font-size:1.7rem;flex-shrink:0;}
+    .p-title{font-weight:700;font-size:.9rem;margin-bottom:.25rem;}
+    .p-desc{font-size:.79rem;color:var(--muted);line-height:1.6;}
+    .partner-cta{background:linear-gradient(135deg,rgba(0,85,204,.12),rgba(0,200,255,.06));border:1px solid rgba(0,200,255,.2);border-radius:20px;padding:2.2rem;text-align:center;}
+    .partner-cta h3{font-size:1.3rem;font-weight:700;margin-bottom:.7rem;}
+    .partner-cta p{font-size:.86rem;color:var(--muted);line-height:1.75;margin-bottom:1.3rem;}
+
+    /* NEWSLETTER */
+    #newsletter{background:var(--bg);}
+    .nl-grid{display:grid;grid-template-columns:1fr 1fr;gap:2.5rem;align-items:start;}
+    .nl-card{background:var(--card);border:1px solid var(--border);border-radius:16px;overflow:hidden;margin-bottom:1rem;}
+    .nl-header{padding:1rem 1.4rem;background:linear-gradient(135deg,rgba(0,85,204,.15),rgba(0,200,255,.04));border-bottom:1px solid var(--border);display:flex;align-items:center;gap:.7rem;}
+    .nl-icon{font-size:1.3rem;}
+    .nl-title{font-weight:700;font-size:.91rem;}
+    .nl-body{padding:1rem 1.4rem;font-size:.82rem;color:var(--muted);line-height:1.7;}
+    .nl-pill{display:inline-block;padding:.17rem .75rem;border-radius:999px;font-size:.67rem;background:rgba(255,200,0,.08);color:#ffc800;border:1px solid rgba(255,200,0,.2);margin-top:.5rem;}
 
     /* CONTACT */
     #contact{background:var(--surface);}
-    .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:3rem;}
-    .contact-item{display:flex;align-items:flex-start;gap:.95rem;padding:.85rem 1.1rem;background:var(--card);border:1px solid var(--border);border-radius:12px;margin-bottom:.8rem;transition:border-color .2s;}
-    .contact-item:hover{border-color:var(--accent);}
-    .ci-icon{font-size:1.25rem;flex-shrink:0;margin-top:.1rem;}
-    .ci-label{font-size:.69rem;color:var(--muted);}
-    .ci-val{font-weight:600;font-size:.87rem;}
-    .ci-note{font-size:.72rem;color:rgba(255,200,0,.75);margin-top:.1rem;}
-    .tm{display:flex;align-items:center;gap:.95rem;padding:.85rem 1.1rem;background:var(--card);border:1px solid var(--border);border-radius:12px;margin-bottom:.7rem;transition:border-color .2s;}
+    .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:2.5rem;}
+    .ci{display:flex;align-items:flex-start;gap:.9rem;padding:.85rem 1rem;background:var(--card);border:1px solid var(--border);border-radius:12px;margin-bottom:.75rem;transition:border-color .2s;}
+    .ci:hover{border-color:var(--accent);}
+    .ci-icon{font-size:1.2rem;flex-shrink:0;margin-top:.1rem;}
+    .ci-label{font-size:.68rem;color:var(--muted);}
+    .ci-val{font-weight:600;font-size:.86rem;}
+    .ci-note{font-size:.71rem;color:rgba(255,200,0,.75);margin-top:.1rem;}
+    .tm{display:flex;align-items:center;gap:.9rem;padding:.8rem 1rem;background:var(--card);border:1px solid var(--border);border-radius:12px;margin-bottom:.65rem;transition:border-color .2s;}
     .tm:hover{border-color:var(--accent);}
-    .tm-av{width:42px;height:42px;border-radius:50%;background:linear-gradient(135deg,var(--accent2),var(--accent));display:flex;align-items:center;justify-content:center;font-weight:700;color:#fff;font-size:.95rem;flex-shrink:0;}
-    .tm-name{font-weight:700;font-size:.88rem;}
-    .tm-role{font-size:.7rem;color:var(--accent);}
-    .tm-email{font-size:.69rem;color:var(--muted);margin-top:.07rem;}
+    .tm-av{width:40px;height:40px;border-radius:50%;background:linear-gradient(135deg,var(--accent2),var(--accent));display:flex;align-items:center;justify-content:center;font-weight:700;color:#fff;font-size:.9rem;flex-shrink:0;}
+    .tm-name{font-weight:700;font-size:.87rem;}
+    .tm-role{font-size:.69rem;color:var(--accent);}
+    .tm-email{font-size:.68rem;color:var(--muted);margin-top:.06rem;}
+    .tm-email a{color:var(--muted);text-decoration:none;}
 
-    footer{border-top:1px solid var(--border);padding:2rem 1.5rem;text-align:center;color:var(--muted);font-size:.81rem;}
+    footer{border-top:1px solid var(--border);padding:2rem 1.5rem;text-align:center;color:var(--muted);font-size:.8rem;}
     footer span{color:var(--accent);}
 
+    /* RESPONSIVE */
     @media(max-width:900px){
       .about-grid,.nl-grid,.contact-grid,.volunteer-grid,.partner-grid{grid-template-columns:1fr;}
       .vm-grid,.values-grid,.vol-roles{grid-template-columns:1fr;}
@@ -208,12 +208,13 @@
       nav{padding:.9rem 1rem;}
       .nav-links{display:none;}
       .committees-grid{grid-template-columns:1fr 1fr;}
+      .hero h1{font-size:2.2rem;}
+      .stat-strip{gap:1.5rem;}
     }
   </style>
 </head>
 <body>
 
-<!-- NAV -->
 <nav>
   <a href="#" class="nav-logo">
     <svg viewBox="0 0 48 48" fill="none"><circle cx="24" cy="24" r="5" fill="currentColor"/><line x1="24" y1="19" x2="10" y2="10" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/><line x1="24" y1="19" x2="38" y2="10" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/><line x1="24" y1="29" x2="10" y2="38" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/><line x1="24" y1="29" x2="38" y2="38" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/><circle cx="10" cy="10" r="4" fill="currentColor" opacity=".7"/><circle cx="38" cy="10" r="4" fill="currentColor" opacity=".7"/><circle cx="10" cy="38" r="4" fill="currentColor" opacity=".7"/><circle cx="38" cy="38" r="4" fill="currentColor" opacity=".7"/></svg>
@@ -223,7 +224,6 @@
     <li><a href="#about">عن النادي</a></li>
     <li><a href="#team">الهيكلة</a></li>
     <li><a href="#activities">الأنشطة</a></li>
-    <li><a href="#timeline">الفعاليات</a></li>
     <li><a href="#join">الانضمام</a></li>
     <li><a href="#volunteer">تطوع</a></li>
     <li><a href="#partner">شراكات</a></li>
@@ -246,11 +246,10 @@
     </div>
   </div>
   <div class="drone-wrap">
-    <svg width="200" height="150" viewBox="0 0 200 150" fill="none">
+    <svg width="180" height="135" viewBox="0 0 200 150" fill="none">
       <rect x="82" y="58" width="36" height="24" rx="8" fill="#0b1120" stroke="#00c8ff" stroke-width="1.5"/>
-      <rect x="90" y="64" width="20" height="12" rx="4" fill="#00c8ff" opacity=".1"/>
-      <circle cx="100" cy="82" r="5.5" fill="#0b1120" stroke="#00c8ff" stroke-width="1.5"/>
-      <circle cx="100" cy="82" r="2.5" fill="#00c8ff" opacity=".5"/>
+      <circle cx="100" cy="80" r="5" fill="#0b1120" stroke="#00c8ff" stroke-width="1.5"/>
+      <circle cx="100" cy="80" r="2.5" fill="#00c8ff" opacity=".5"/>
       <line x1="82" y1="65" x2="30" y2="38" stroke="#1a2d4a" stroke-width="3" stroke-linecap="round"/>
       <line x1="118" y1="65" x2="170" y2="38" stroke="#1a2d4a" stroke-width="3" stroke-linecap="round"/>
       <line x1="82" y1="74" x2="30" y2="101" stroke="#1a2d4a" stroke-width="3" stroke-linecap="round"/>
@@ -275,13 +274,13 @@
   </div>
 </section>
 
-<!-- BRANCHES STRIP -->
+<!-- BRANCHES -->
 <div class="branches-strip">
   <div class="branches-inner">
-    <span class="branches-label">فروعنا في المملكة</span>
+    <span class="branches-label">فروعنا</span>
     <div class="branches-list">
-      <span class="branch-tag active">🟢 الرياض — نشط</span>
-      <span class="branch-tag active">🟢 الدمام — نشط</span>
+      <span class="branch-tag active">🟢 الرياض</span>
+      <span class="branch-tag active">🟢 الدمام</span>
       <span class="branch-tag">جدة</span>
       <span class="branch-tag">المدينة المنورة</span>
       <span class="branch-tag">القصيم</span>
@@ -290,7 +289,7 @@
       <span class="branch-tag">حائل</span>
       <span class="branch-tag">جازان</span>
     </div>
-    <span style="font-size:.72rem;color:var(--muted);white-space:nowrap;">النادي متاح لجميع فروع الجامعة · الأعضاء النشطون حالياً في الرياض والدمام</span>
+    <span style="font-size:.71rem;color:var(--muted);">النادي لجميع فروع الجامعة · الأعضاء النشطون حالياً في الرياض والدمام</span>
   </div>
 </div>
 
@@ -302,21 +301,21 @@
         <div class="section-label">من نحن</div>
         <h2 class="section-title">عن نادي الدرونز</h2>
         <div class="divider"></div>
-        <p class="section-desc">نادٍ تقني متخصص تأسس في كلية الحوسبة والمعلوماتية بالجامعة السعودية الإلكترونية في سبتمبر 2025، تحت إشراف عمادة شؤون الطلاب. يهدف إلى تشكيل منصة متخصصة لتطوير مهارات الطلاب التقنية والإبداعية وتعزيز ثقافة الابتكار في البيئة الجامعية.</p>
+        <p class="section-desc">نادٍ تقني متخصص تأسس في كلية الحوسبة والمعلوماتية بالجامعة السعودية الإلكترونية في سبتمبر 2025، تحت إشراف عمادة شؤون الطلاب. يهدف إلى تشكيل منصة لتطوير مهارات الطلاب التقنية والإبداعية وتعزيز ثقافة الابتكار في البيئة الجامعية.</p>
         <div class="vm-grid">
           <div class="vm-card">
             <div class="vm-label">الرؤية</div>
-            <div class="vm-text">أن يكون نادي الدرونز المنصة الجامعية الرائدة محلياً وعالمياً في مجال الطائرات بدون طيار، ومختبراً حقيقياً للأفكار والمبادرات الابتكارية.</div>
+            <div class="vm-text">أن يكون نادي الدرونز المنصة الجامعية الرائدة محلياً وعالمياً في مجال الطائرات بدون طيار.</div>
           </div>
           <div class="vm-card">
             <div class="vm-label">الرسالة</div>
-            <div class="vm-text">تمكين الطلبة من التميز والابتكار في مجال الدرونز عبر بيئة تعليمية متكاملة تجمع التعلم العملي، والإبداع، وريادة الأعمال.</div>
+            <div class="vm-text">تمكين الطلبة من التميز والابتكار عبر بيئة تعليمية متكاملة تجمع التعلم العملي والإبداع وريادة الأعمال.</div>
           </div>
         </div>
         <div style="margin-top:1rem;">
           <div class="vm-card" style="background:linear-gradient(135deg,rgba(0,85,204,.1),rgba(0,200,255,.03));">
-            <div class="vm-label">الأهداف الاستراتيجية</div>
-            <div class="vm-text">• ترسيخ الحوكمة والشفافية · خلق بيئة محفزة للتعلم التقني<br>• إعداد قادة شباب لتحقيق رؤية المملكة 2030<br>• بناء شراكات استراتيجية مع جهات متخصصة<br>• تمثيل الجامعة في المسابقات الخارجية</div>
+            <div class="vm-label">الأهداف</div>
+            <div class="vm-text">• ترسيخ الحوكمة والشفافية · خلق بيئة محفزة للتعلم التقني<br>• إعداد قادة شباب لتحقيق رؤية 2030<br>• بناء شراكات استراتيجية · تمثيل الجامعة خارجياً</div>
           </div>
         </div>
       </div>
@@ -341,8 +340,6 @@
       <div class="section-label">الهيكل التنظيمي</div>
       <h2 class="section-title">فريق القيادة</h2>
       <div class="divider"></div>
-    </div>
-    <div class="reveal">
       <div class="org-top">
         <div class="org-supervisor">
           <div class="org-role-lbl">المشرفة الأكاديمية</div>
@@ -351,8 +348,7 @@
       </div>
       <div class="org-connector"></div>
       <div class="founders-row">
-        <div class="f-line-l"></div>
-        <div class="f-line-r"></div>
+        <div class="f-line-l"></div><div class="f-line-r"></div>
         <div class="org-card">
           <div class="org-avatar">ش</div>
           <div class="org-badge">رئيسة ومؤسسة النادي</div>
@@ -367,7 +363,7 @@
         </div>
       </div>
       <div class="vp-row">
-        <div class="org-card" style="min-width:270px;">
+        <div class="org-card" style="min-width:260px;">
           <div class="org-avatar">أ</div>
           <div class="org-badge">نائب رئيس النادي</div>
           <div class="org-name">أمل القحطاني</div>
@@ -376,10 +372,10 @@
       </div>
       <div class="committees-label">اللجان الأربع</div>
       <div class="committees-grid">
-        <div class="committee-card"><div class="committee-icon">📋</div><div class="committee-name">لجنة التخطيط</div><div class="committee-desc">الرؤية الاستراتيجية، تحليل الاحتياجات، وتحديد الأهداف والخطط الزمنية.</div></div>
-        <div class="committee-card"><div class="committee-icon">⚙️</div><div class="committee-name">لجنة التنفيذ</div><div class="committee-desc">تحويل الخطط إلى واقع عملي، متابعة سير العمل، وتنسيق الفرق العاملة.</div></div>
-        <div class="committee-card"><div class="committee-icon">📢</div><div class="committee-name">لجنة الإعلام</div><div class="committee-desc">استراتيجية التواصل، الإعلام المرئي، والحملات الرقمية والترويجية.</div></div>
-        <div class="committee-card"><div class="committee-icon">✅</div><div class="committee-name">لجنة الجودة</div><div class="committee-desc">ضمان معايير الأداء، تقييم النتائج، واقتراح التحسينات المستمرة.</div></div>
+        <div class="committee-card"><div class="committee-icon">📋</div><div class="committee-name">لجنة التخطيط</div><div class="committee-desc">الرؤية الاستراتيجية وتحديد الأهداف والخطط الزمنية.</div></div>
+        <div class="committee-card"><div class="committee-icon">⚙️</div><div class="committee-name">لجنة التنفيذ</div><div class="committee-desc">تحويل الخطط لواقع عملي ومتابعة سير العمل.</div></div>
+        <div class="committee-card"><div class="committee-icon">📢</div><div class="committee-name">لجنة الإعلام</div><div class="committee-desc">استراتيجية التواصل والإعلام المرئي والرقمي.</div></div>
+        <div class="committee-card"><div class="committee-icon">✅</div><div class="committee-name">لجنة الجودة</div><div class="committee-desc">ضمان معايير الأداء وتقييم النتائج والتحسين المستمر.</div></div>
       </div>
     </div>
   </div>
@@ -392,65 +388,54 @@
       <div class="section-label">ما نقدمه</div>
       <h2 class="section-title">الأنشطة والبرامج</h2>
       <div class="divider"></div>
-      <p class="section-desc">مبادرات، تحديات، معسكرات، زيارات ميدانية، لقاءات، بودكاست، ونشرات — كل ما تحتاجه لتبني مسيرتك في عالم الدرونز.</p>
+      <p class="section-desc">مبادرات، تحديات، معسكرات، زيارات ميدانية، لقاءات، بودكاست، ونشرات أسبوعية.</p>
     </div>
-
-    <!-- مبادرات -->
-    <h3 style="font-size:.8rem;color:var(--accent);letter-spacing:2px;text-transform:uppercase;margin:2.5rem 0 1rem;">✦ المبادرات</h3>
+    <h3 style="font-size:.78rem;color:var(--accent);letter-spacing:2px;text-transform:uppercase;margin:2rem 0 1rem;">✦ المبادرات</h3>
     <div class="activities-grid" style="margin-top:0;">
       <div class="activity-card reveal">
         <div class="activity-header"><div class="activity-icon">🏕️</div><div><div class="activity-tag">مبادرة تدريبية</div><div class="activity-title">معسكر المستقبل المحلِّق</div></div></div>
-        <div class="activity-body">برنامج "الدرونز والذكاء الاصطناعي في خدمة رؤية 2030" — معسكر للمبتدئين يشمل مكونات الدرونز وأساسيات الطيران والتحكم، بالتعاون مع مدربين مختصين وأكاديمية طويق.</div>
+        <div class="activity-body">برنامج للمبتدئين يشمل مكونات الدرونز وأساسيات الطيران والتحكم، بالتعاون مع مدربين مختصين وأكاديمية طويق.</div>
         <div class="activity-footer"><a href="https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=OnYAH4cfO0e7obbHRq8D5HEHLBJjMttNu29PKxLdw3tUNEcwSDJHV0JUQjhSVkc2UkpNUEQ0R0ZLMC4u" target="_blank" class="btn btn-outline btn-sm">سجّل اهتمامك</a></div>
       </div>
       <div class="activity-card reveal">
         <div class="activity-header"><div class="activity-icon">🎙️</div><div><div class="activity-tag">بودكاست</div><div class="activity-title">درون كاست</div></div></div>
-        <div class="activity-body">سلسلة حوارية تقدم محتوى عربياً عن الطائرات بدون طيار، تستضيف خبراء لتبادل التجارب العملية ومسارات التطوير المهني في المجال.</div>
+        <div class="activity-body">سلسلة حوارية تستضيف خبراء لتبادل التجارب العملية ومسارات التطوير المهني في مجال الدرونز.</div>
         <div class="activity-footer"><a href="https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=OnYAH4cfO0e7obbHRq8D5HEHLBJjMttNu29PKxLdw3tUNEcwSDJHV0JUQjhSVkc2UkpNUEQ0R0ZLMC4u" target="_blank" class="btn btn-outline btn-sm">سجّل اهتمامك</a></div>
       </div>
     </div>
-
-    <!-- تحديات -->
-    <h3 style="font-size:.8rem;color:var(--accent);letter-spacing:2px;text-transform:uppercase;margin:2.5rem 0 1rem;">✦ التحديات</h3>
+    <h3 style="font-size:.78rem;color:var(--accent);letter-spacing:2px;text-transform:uppercase;margin:2rem 0 1rem;">✦ التحديات</h3>
     <div class="activities-grid" style="margin-top:0;">
       <div class="activity-card reveal">
         <div class="activity-header"><div class="activity-icon">🎮</div><div><div class="activity-tag">تحدي</div><div class="activity-title">محلِّقو الدرونز</div></div></div>
-        <div class="activity-body">بطولة لمحاكاة قيادة الطائرات بدون طيار تتيح للمشاركين تجربة التحكم في أجواء تنافسية وتعليمية مثيرة.</div>
+        <div class="activity-body">بطولة لمحاكاة قيادة الطائرات بدون طيار في أجواء تنافسية وتعليمية مثيرة.</div>
         <div class="activity-footer"><a href="https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=OnYAH4cfO0e7obbHRq8D5HEHLBJjMttNu29PKxLdw3tURE1LMTFLWTVWNTkxNDc3MlQ1Q1hHNVkwSS4u" target="_blank" class="btn btn-outline btn-sm">سجّل للتحدي</a></div>
       </div>
       <div class="activity-card reveal">
         <div class="activity-header"><div class="activity-icon">🎬</div><div><div class="activity-tag">تحدي إبداعي</div><div class="activity-title">أجنحة سينمائية</div></div></div>
-        <div class="activity-body">تحدي يجمع فن التصوير الجوي وإبداع السينما لإنتاج مقاطع مرئية احترافية بالطائرات بدون طيار.</div>
+        <div class="activity-body">تحدي يجمع التصوير الجوي وإبداع السينما لإنتاج مقاطع مرئية احترافية بالدرونز.</div>
         <div class="activity-footer"><a href="https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=OnYAH4cfO0e7obbHRq8D5HEHLBJjMttNu29PKxLdw3tURE1LMTFLWTVWNTkxNDc3MlQ1Q1hHNVkwSS4u" target="_blank" class="btn btn-outline btn-sm">سجّل للتحدي</a></div>
       </div>
     </div>
-
-    <!-- معسكرات + زيارات + لقاءات -->
-    <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(265px,1fr));gap:1.4rem;margin-top:2.5rem;">
+    <div class="activities-grid" style="margin-top:1.3rem;">
       <div class="activity-card reveal">
         <div class="activity-header"><div class="activity-icon">⚔️</div><div><div class="activity-tag">هاكثون</div><div class="activity-title">DroneCathon</div></div></div>
-        <div class="activity-body">هاكثون متخصص يجمع الطلاب المبتكرين لتطوير حلول تقنية إبداعية في بيئة تنافسية محفزة مدعومة بخبراء المجال.</div>
+        <div class="activity-body">هاكثون متخصص لتطوير حلول تقنية إبداعية في بيئة تنافسية محفزة.</div>
         <div class="activity-footer"><a href="https://forms.office.com/Pages/ResponsePage.aspx?id=OnYAH4cfO0e7obbHRq8D5HEHLBJjMttNu29PKxLdw3tUNVlHR01NNzQ1WThEU0ZIQlU1WDFTU0RGTi4u" target="_blank" class="btn btn-outline btn-sm">سجّل في الكاثون</a></div>
       </div>
       <div class="activity-card reveal">
         <div class="activity-header"><div class="activity-icon">🗺️</div><div><div class="activity-tag">زيارات ميدانية</div><div class="activity-title">زيارة بطولة DCL</div></div></div>
-        <div class="activity-body">زيارة ميدانية لمتابعة Drone Champions League في أكاديمية طويق، للاطلاع على المنافسات الاحترافية والتقنيات المتقدمة.</div>
+        <div class="activity-body">زيارة لمتابعة Drone Champions League في أكاديمية طويق، للاطلاع على المنافسات الاحترافية.</div>
         <div class="activity-footer"><a href="https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=OnYAH4cfO0e7obbHRq8D5HEHLBJjMttNu29PKxLdw3tUNEcwSDJHV0JUQjhSVkc2UkpNUEQ0R0ZLMC4u" target="_blank" class="btn btn-outline btn-sm">سجّل اهتمامك</a></div>
       </div>
       <div class="activity-card reveal">
-        <div class="activity-header"><div class="activity-icon">🛸</div><div><div class="activity-tag">فعالية كبرى</div><div class="activity-title">درون شو — حفل التخرج</div></div></div>
-        <div class="activity-body">عرض احترافي للطائرات بدون طيار ضمن حفل الخريجين بالتعاون مع شركة متخصصة. تدريب وتنفيذ واقعي لعرض جوي.</div>
+        <div class="activity-header"><div class="activity-icon">💬</div><div><div class="activity-tag">لقاءات</div><div class="activity-title">لقاءات مع خبراء</div></div></div>
+        <div class="activity-body">لقاءات دورية تستضيف متخصصين في الدرونز والتقنية لتوجيه الطلاب نحو المسارات المهنية.</div>
         <div class="activity-footer"><a href="https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=OnYAH4cfO0e7obbHRq8D5HEHLBJjMttNu29PKxLdw3tUNEcwSDJHV0JUQjhSVkc2UkpNUEQ0R0ZLMC4u" target="_blank" class="btn btn-outline btn-sm">سجّل اهتمامك</a></div>
       </div>
       <div class="activity-card reveal">
-        <div class="activity-header"><div class="activity-icon">💬</div><div><div class="activity-tag">لقاءات</div><div class="activity-title">لقاءات حوارية مع خبراء</div></div></div>
-        <div class="activity-body">لقاءات دورية تستضيف متخصصين في مجال الدرونز والتقنية لتبادل الخبرات وتوجيه الطلاب نحو المسارات المهنية.</div>
-        <div class="activity-footer"><a href="https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=OnYAH4cfO0e7obbHRq8D5HEHLBJjMttNu29PKxLdw3tUNEcwSDJHV0JUQjhSVkc2UkpNUEQ0R0ZLMC4u" target="_blank" class="btn btn-outline btn-sm">سجّل اهتمامك</a></div>
-      </div>
-      <div class="activity-card reveal">
-        <div class="activity-header"><div class="activity-icon">📰</div><div><div class="activity-tag">نشرات أسبوعية</div><div class="activity-title">نشرة نادي الدرونز</div></div></div>
-        <div class="activity-body">نشرات توعوية وتثقيفية أسبوعية تغطي أحدث تطبيقات الدرونز، التقنيات الناشئة، والمستجدات في مجال الطيران المرتبط برؤية 2030.</div>
-        <div class="activity-footer"><span style="font-size:.75rem;color:var(--muted);">📧 تُرسَل عبر البريد الجامعي أسبوعياً</span></div>
+        <div class="activity-header"><div class="activity-icon">📰</div><div><div class="activity-tag">أسبوعي</div><div class="activity-title">النشرة الأسبوعية</div></div></div>
+        <div class="activity-body">نشرات توعوية أسبوعية تغطي أحدث تطبيقات الدرونز والتقنيات الناشئة ورؤية 2030.</div>
+        <div class="activity-footer"><span style="font-size:.74rem;color:var(--muted);">📧 تُرسَل عبر البريد الجامعي</span></div>
       </div>
     </div>
   </div>
@@ -465,14 +450,14 @@
       <div class="divider"></div>
     </div>
     <div class="tl-list reveal">
-      <div class="tl-item"><div class="tl-dot"></div><div class="tl-date">أسبوع ٢ — يناير / فبراير ٢٠٢٦</div><div class="tl-title">🚀 فعالية تدشين نادي الدرونز</div><p class="tl-desc">فعالية تدشين رسمية تتضمن جلسات تفاعلية، استضافة متخصصين، والإعلان عن مبادرات النادي. الرياض والدمام.</p></div>
-      <div class="tl-item"><div class="tl-dot"></div><div class="tl-date">أسبوع ٤ — فبراير ٢٠٢٦</div><div class="tl-title">🏕️ معسكر المستقبل المحلِّق: الدرونز والذكاء الاصطناعي</div><p class="tl-desc">معسكر تدريبي للمبتدئين عبر منصة إلكترونية بالتعاون مع مدربين مختصين. يشمل مكونات الدرونز وأساسيات الطيران والسلامة.</p></div>
+      <div class="tl-item"><div class="tl-dot"></div><div class="tl-date">أسبوع ٢ — يناير / فبراير ٢٠٢٦</div><div class="tl-title">🚀 فعالية تدشين نادي الدرونز</div><p class="tl-desc">فعالية رسمية تتضمن جلسات تفاعلية واستضافة متخصصين والإعلان عن مبادرات النادي. الرياض والدمام.</p></div>
+      <div class="tl-item"><div class="tl-dot"></div><div class="tl-date">أسبوع ٤ — فبراير ٢٠٢٦</div><div class="tl-title">🏕️ معسكر المستقبل المحلِّق</div><p class="tl-desc">معسكر تدريبي للمبتدئين عبر منصة إلكترونية بالتعاون مع مدربين مختصين. الدرونز والذكاء الاصطناعي في خدمة رؤية 2030.</p></div>
       <div class="tl-item"><div class="tl-dot"></div><div class="tl-date">أسبوع ٧ — مارس ٢٠٢٦</div><div class="tl-title">🎬 تحدي أجنحة سينمائية + مبادرة "من الصفر حتى الاحتراف"</div><p class="tl-desc">تحدي سينمائي إبداعي للتصوير الجوي، وإطلاق مبادرة تدريبية شاملة.</p></div>
-      <div class="tl-item"><div class="tl-dot"></div><div class="tl-date">أسبوع ١٤ — أبريل ٢٠٢٦</div><div class="tl-title">✈️ ورشة رخصة الدرونز: خطوتك نحو الطيران الاحترافي</div><p class="tl-desc">ورشة متخصصة بقوانين الطيران ومتطلبات الترخيص مع توجيه عملي نحو رخصة التشغيل.</p></div>
-      <div class="tl-item"><div class="tl-dot"></div><div class="tl-date">٢٠ أبريل — ١٠ مايو ٢٠٢٦</div><div class="tl-title">🗺️ زيارة بطولة الدرونز DCL في أكاديمية طويق</div><p class="tl-desc">زيارة ميدانية لمتابعة Drone Champions League، للاطلاع على المنافسات الاحترافية وآليات التنظيم.</p></div>
-      <div class="tl-item"><div class="tl-dot"></div><div class="tl-date">٢٦ أبريل — ١٧ مايو ٢٠٢٦</div><div class="tl-title">🎙️ درون كاست 1: رحلتي مع الدرونز</div><p class="tl-desc">أول حلقة باستضافة د. نهى أحمد الحارثي — مديرة التقنيات والروبوتات في نيوم. رحلتها الأكاديمية ودور المرأة في الابتكار التقني.</p></div>
-      <div class="tl-item"><div class="tl-dot"></div><div class="tl-date">٢٧–٢٨ أبريل ٢٠٢٦</div><div class="tl-title">🛸 درون شو في حفل التخرج</div><p class="tl-desc">عرض احترافي ضمن حفل الخريجين بالتعاون مع شركة متخصصة. تدريب وتنفيذ عرض جوي احترافي.</p></div>
-      <div class="tl-item"><div class="tl-dot"></div><div class="tl-date">١٢–١٩ مايو ٢٠٢٦</div><div class="tl-title">📰 نشرة أغرب استخدامات الدرونز</div><p class="tl-desc">نشرة توعوية عن الاستخدامات غير التقليدية للدرونز حول العالم مع ربطها بالابتكار المحلي ورؤية 2030.</p></div>
+      <div class="tl-item"><div class="tl-dot"></div><div class="tl-date">أسبوع ١٤ — أبريل ٢٠٢٦</div><div class="tl-title">✈️ ورشة رخصة الدرونز</div><p class="tl-desc">ورشة متخصصة بقوانين الطيران ومتطلبات الترخيص مع توجيه عملي نحو رخصة التشغيل.</p></div>
+      <div class="tl-item"><div class="tl-dot"></div><div class="tl-date">٢٠ أبريل — ١٠ مايو ٢٠٢٦</div><div class="tl-title">🗺️ زيارة بطولة DCL في أكاديمية طويق</div><p class="tl-desc">زيارة ميدانية لمتابعة Drone Champions League والاطلاع على المنافسات الاحترافية.</p></div>
+      <div class="tl-item"><div class="tl-dot"></div><div class="tl-date">٢٦ أبريل — ١٧ مايو ٢٠٢٦</div><div class="tl-title">🎙️ درون كاست 1: رحلتي مع الدرونز</div><p class="tl-desc">باستضافة د. نهى أحمد الحارثي — مديرة التقنيات والروبوتات في نيوم.</p></div>
+      <div class="tl-item"><div class="tl-dot"></div><div class="tl-date">٢٧–٢٨ أبريل ٢٠٢٦</div><div class="tl-title">🛸 درون شو في حفل التخرج</div><p class="tl-desc">عرض احترافي ضمن حفل الخريجين بالتعاون مع شركة متخصصة.</p></div>
+      <div class="tl-item"><div class="tl-dot"></div><div class="tl-date">مايو ٢٠٢٦</div><div class="tl-title">📰 نشرة أغرب استخدامات الدرونز</div><p class="tl-desc">نشرة توعوية عن الاستخدامات غير التقليدية للدرونز حول العالم.</p></div>
     </div>
   </div>
 </section>
@@ -484,10 +469,9 @@
       <div class="section-label">كن جزءاً من الفريق</div>
       <h2 class="section-title">انضم إلى نادي الدرونز</h2>
       <div class="divider"></div>
-      <p class="section-desc">لا تحتاج خبرة مسبقة — فقط شغف وفضول. نرحب بجميع التخصصات. اختر مسارك الآن.</p>
+      <p class="section-desc">لا تحتاج خبرة مسبقة — فقط شغف وفضول. نرحب بجميع التخصصات.</p>
     </div>
     <div class="join-grid">
-      <!-- عضو إداري -->
       <div class="join-card reveal">
         <div class="join-icon">👑</div>
         <div class="join-title">عضو إداري</div>
@@ -495,56 +479,50 @@
         <ul class="join-benefits">
           <li>شهادة خبرة قيادية معتمدة من الكلية</li>
           <li>ساعات تطوعية موثّقة أكاديمياً</li>
-          <li>أولوية في المسابقات والفعاليات الخارجية</li>
-          <li>بناء شبكة علاقات مهنية مع خبراء المجال</li>
+          <li>أولوية في المسابقات الخارجية</li>
+          <li>شبكة علاقات مهنية مع خبراء المجال</li>
           <li>تطوير مهارات قيادية وإدارية حقيقية</li>
         </ul>
-        <a href="https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=OnYAH4cfO0e7obbHRq8D5HEHLBJjMttNu29PKxLdw3tUNEcwSDJHV0JUQjhSVkc2UkpNUEQ0R0ZLMC4u" target="_blank" class="btn btn-primary" style="text-align:center;width:100%;">قدِّم الآن — عضو إداري</a>
+        <a href="https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=OnYAH4cfO0e7obbHRq8D5HEHLBJjMttNu29PKxLdw3tUNEcwSDJHV0JUQjhSVkc2UkpNUEQ0R0ZLMC4u" target="_blank" class="btn btn-primary" style="width:100%;">قدِّم الآن — عضو إداري</a>
       </div>
-
-      <!-- عضو مستفيد -->
       <div class="join-card reveal">
         <div class="join-icon">🎓</div>
         <div class="join-title">عضو مستفيد</div>
-        <div class="join-desc">شارك في الأنشطة والفعاليات وطوِّر مهاراتك التقنية دون أي التزامات إدارية.</div>
+        <div class="join-desc">شارك في الأنشطة وطوِّر مهاراتك التقنية دون أي التزامات إدارية.</div>
         <ul class="join-benefits">
-          <li>حضور جميع الفعاليات والورش التدريبية</li>
+          <li>حضور جميع الفعاليات والورش</li>
           <li>الوصول للمحتوى التعليمي والنشرات</li>
           <li>المشاركة في التحديات والمعسكرات</li>
           <li>التواصل مع مجتمع تقني متميز</li>
         </ul>
-        <a href="https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=OnYAH4cfO0e7obbHRq8D5HEHLBJjMttNu29PKxLdw3tUNEcwSDJHV0JUQjhSVkc2UkpNUEQ0R0ZLMC4u" target="_blank" class="btn btn-outline" style="text-align:center;width:100%;">سجِّل كعضو مستفيد</a>
+        <a href="https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=OnYAH4cfO0e7obbHRq8D5HEHLBJjMttNu29PKxLdw3tUNEcwSDJHV0JUQjhSVkc2UkpNUEQ0R0ZLMC4u" target="_blank" class="btn btn-outline" style="width:100%;">سجِّل كعضو مستفيد</a>
       </div>
-
-      <!-- درون كاثون -->
       <div class="join-card reveal">
         <div class="join-icon">⚔️</div>
-        <div class="join-title">التقديم على DroneCathon</div>
-        <div class="join-desc">هاكثون الدرونز الطلابي — سجّل فريقك أو بشكل فردي في أبرز تحدٍّ تقني هذا الفصل.</div>
+        <div class="join-title">DroneCathon</div>
+        <div class="join-desc">هاكثون الدرونز الطلابي — سجّل فريقك في أبرز تحدٍّ تقني هذا الفصل.</div>
         <ul class="join-benefits">
           <li>تجربة هاكثون حقيقية ومحفزة</li>
           <li>شهادة مشاركة معتمدة</li>
           <li>جوائز للمتميزين</li>
           <li>تطبيق عملي للمهارات التقنية</li>
         </ul>
-        <a href="https://forms.office.com/Pages/ResponsePage.aspx?id=OnYAH4cfO0e7obbHRq8D5HEHLBJjMttNu29PKxLdw3tUNVlHR01NNzQ1WThEU0ZIQlU1WDFTU0RGTi4u" target="_blank" class="btn btn-outline" style="text-align:center;width:100%;">سجّل في DroneCathon</a>
+        <a href="https://forms.office.com/Pages/ResponsePage.aspx?id=OnYAH4cfO0e7obbHRq8D5HEHLBJjMttNu29PKxLdw3tUNVlHR01NNzQ1WThEU0ZIQlU1WDFTU0RGTi4u" target="_blank" class="btn btn-outline" style="width:100%;">سجّل في DroneCathon</a>
       </div>
-
-      <!-- تحدي محلقو الدرونز -->
       <div class="join-card reveal">
         <div class="join-icon">🎮</div>
         <div class="join-title">تحدي محلِّقو الدرونز</div>
-        <div class="join-desc">بطولة محاكاة قيادة الطائرات بدون طيار — اختبر مهاراتك في بيئة تنافسية وتعليمية.</div>
+        <div class="join-desc">بطولة محاكاة قيادة الطائرات — اختبر مهاراتك في بيئة تنافسية.</div>
         <ul class="join-benefits">
           <li>بطولة محاكاة احترافية</li>
-          <li>أجواء تنافسية وتعليمية</li>
-          <li>شهادة مشاركة معتمدة</li>
           <li>مفتوح لجميع المستويات</li>
+          <li>شهادة مشاركة معتمدة</li>
+          <li>أجواء تنافسية وتعليمية</li>
         </ul>
-        <a href="https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=OnYAH4cfO0e7obbHRq8D5HEHLBJjMttNu29PKxLdw3tURE1LMTFLWTVWNTkxNDc3MlQ1Q1hHNVkwSS4u" target="_blank" class="btn btn-outline" style="text-align:center;width:100%;">سجّل في التحدي</a>
+        <a href="https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=OnYAH4cfO0e7obbHRq8D5HEHLBJjMttNu29PKxLdw3tURE1LMTFLWTVWNTkxNDc3MlQ1Q1hHNVkwSS4u" target="_blank" class="btn btn-outline" style="width:100%;">سجّل في التحدي</a>
       </div>
     </div>
-    <div class="forms-note reveal">📝 جميع نماذج التسجيل عبر Microsoft Forms — بعد التقديم سيتم التواصل معك عبر البريد الجامعي.</div>
+    <div class="forms-note reveal">📝 التسجيل عبر Microsoft Forms · بعد التقديم سيتم التواصل معك عبر البريد الجامعي</div>
   </div>
 </section>
 
@@ -556,27 +534,27 @@
         <div class="section-label">فرص التطوع</div>
         <h2 class="section-title">تطوّع مع النادي</h2>
         <div class="divider"></div>
-        <p class="section-desc" style="margin-bottom:1.5rem;">نادي الدرونز يبحث عن مبدعين لإثراء فعالياته وأنشطته. انضم كمتطوع في أحد هذه الأدوار:</p>
+        <p class="section-desc" style="margin-bottom:1.2rem;">نبحث عن مبدعين لإثراء فعاليات النادي. انضم كمتطوع في أحد هذه الأدوار:</p>
         <div class="vol-roles">
           <div class="vol-role"><div class="vol-icon">🎨</div><div class="vol-name">مصمم جرافيك</div></div>
           <div class="vol-role"><div class="vol-icon">✍️</div><div class="vol-name">كاتب محتوى</div></div>
           <div class="vol-role"><div class="vol-icon">🎙️</div><div class="vol-name">مقدّم برامج</div></div>
           <div class="vol-role"><div class="vol-icon">📸</div><div class="vol-name">مصور فوتوغرافي</div></div>
           <div class="vol-role"><div class="vol-icon">🎬</div><div class="vol-name">محرر فيديو</div></div>
-          <div class="vol-role"><div class="vol-icon">💻</div><div class="vol-name">مطوّر / تقني</div></div>
+          <div class="vol-role"><div class="vol-icon">💻</div><div class="vol-name">مطوّر تقني</div></div>
         </div>
-        <p style="font-size:.8rem;color:var(--muted);margin-top:1.2rem;line-height:1.7;">⭐ عندنا فعالية حضورية بالرياض قريباً — نرحب بأي ترشيح لأعضاء جدد!</p>
+        <p style="font-size:.79rem;color:var(--muted);margin-top:1rem;line-height:1.7;">⭐ عندنا فعالية حضورية بالرياض قريباً — نرحب بأي ترشيح!</p>
       </div>
       <div style="display:flex;flex-direction:column;gap:1rem;">
-        <div style="background:linear-gradient(135deg,rgba(0,85,204,.12),rgba(0,200,255,.06));border:1px solid rgba(0,200,255,.2);border-radius:20px;padding:2.2rem;text-align:center;">
-          <div style="font-size:2.5rem;margin-bottom:1rem;">🙋‍♀️</div>
-          <h3 style="font-size:1.15rem;font-weight:700;margin-bottom:.7rem;">تطوّع الآن</h3>
-          <p style="font-size:.85rem;color:var(--muted);line-height:1.7;margin-bottom:1.4rem;">أرسل طلب التطوع عبر النموذج الرسمي وسيتم التواصل معك خلال أيام.</p>
-          <a href="https://forms.cloud.microsoft/Pages/DesignPageV2.aspx?subpage=design&FormId=OnYAH4cfO0e7obbHRq8D5B99h1OurFhOlgCk0ZkyBlBUM05TR1dST1FHTFBSNURWWUdKMkY3NkdQUi4u" target="_blank" class="btn btn-primary" style="display:block;text-align:center;">قدّم طلب التطوع</a>
+        <div style="background:linear-gradient(135deg,rgba(0,85,204,.12),rgba(0,200,255,.06));border:1px solid rgba(0,200,255,.2);border-radius:20px;padding:2rem;text-align:center;">
+          <div style="font-size:2.3rem;margin-bottom:.9rem;">🙋‍♀️</div>
+          <h3 style="font-size:1.1rem;font-weight:700;margin-bottom:.6rem;">تطوّع الآن</h3>
+          <p style="font-size:.83rem;color:var(--muted);line-height:1.7;margin-bottom:1.2rem;">أرسل طلب التطوع وسيتم التواصل معك خلال أيام.</p>
+          <a href="https://forms.cloud.microsoft/Pages/DesignPageV2.aspx?subpage=design&FormId=OnYAH4cfO0e7obbHRq8D5B99h1OurFhOlgCk0ZkyBlBUM05TR1dST1FHTFBSNURWWUdKMkY3NkdQUi4u" target="_blank" class="btn btn-primary" style="display:block;">قدّم طلب التطوع</a>
         </div>
-        <div style="background:var(--card);border:1px solid var(--border);border-radius:14px;padding:1.3rem;">
-          <div style="font-size:.72rem;color:var(--accent);letter-spacing:1.5px;text-transform:uppercase;margin-bottom:.5rem;">مزايا التطوع</div>
-          <div style="font-size:.82rem;color:var(--muted);line-height:1.75;">• ساعات تطوع موثّقة ومعتمدة<br>• شهادة تطوع من النادي<br>• بناء ملف مهني قوي<br>• أولوية في الفعاليات القادمة</div>
+        <div style="background:var(--card);border:1px solid var(--border);border-radius:14px;padding:1.2rem;">
+          <div style="font-size:.7rem;color:var(--accent);letter-spacing:1.5px;text-transform:uppercase;margin-bottom:.5rem;">مزايا التطوع</div>
+          <div style="font-size:.81rem;color:var(--muted);line-height:1.8;">• ساعات تطوع موثّقة ومعتمدة<br>• شهادة تطوع من النادي<br>• بناء ملف مهني قوي<br>• أولوية في الفعاليات القادمة</div>
         </div>
       </div>
     </div>
@@ -591,38 +569,50 @@
         <div class="section-label">الشراكات</div>
         <h2 class="section-title">كن مدرِّباً · كن شريكاً</h2>
         <div class="divider"></div>
-        <p class="section-desc" style="margin-bottom:1.5rem;">نبحث عن دكاترة وجهات متخصصة تؤمن بأهمية تطوير الجيل القادم في مجال تقنيات الطيران بدون طيار. فرصة حقيقية لترك أثر في مسيرة الطلاب.</p>
+        <p class="section-desc" style="margin-bottom:1.2rem;">نبحث عن دكاترة وجهات متخصصة تؤمن بأهمية تطوير الجيل القادم في مجال تقنيات الطيران بدون طيار.</p>
         <div class="partner-cards">
-          <div class="partner-card">
-            <div class="partner-card-icon">👨‍🏫</div>
-            <div>
-              <div class="partner-card-title">كن مدرِّباً</div>
-              <div class="partner-card-desc">إذا كنت متخصصاً في الدرونز أو التقنيات المرتبطة، انضم كمدرب في معسكراتنا وورشنا التدريبية.</div>
-            </div>
-          </div>
-          <div class="partner-card">
-            <div class="partner-card-icon">🏢</div>
-            <div>
-              <div class="partner-card-title">شراكة مؤسسية</div>
-              <div class="partner-card-desc">جهات وشركات ترغب في الانخراط مع المجتمع الطلابي وإتاحة فرص تدريبية أو تعاون في مشاريع الدرونز.</div>
-            </div>
-          </div>
-          <div class="partner-card">
-            <div class="partner-card-icon">🎓</div>
-            <div>
-              <div class="partner-card-title">شراكة أكاديمية</div>
-              <div class="partner-card-desc">أعضاء هيئة تدريس وباحثون يرغبون في دعم مبادرات النادي وتوجيه الطلاب نحو البحث والتطوير.</div>
-            </div>
-          </div>
+          <div class="partner-card"><div class="p-icon">👨‍🏫</div><div><div class="p-title">كن مدرِّباً</div><div class="p-desc">إذا كنت متخصصاً في الدرونز، انضم كمدرب في معسكراتنا وورشنا التدريبية.</div></div></div>
+          <div class="partner-card"><div class="p-icon">🏢</div><div><div class="p-title">شراكة مؤسسية</div><div class="p-desc">شركات وجهات ترغب في الانخراط مع المجتمع الطلابي وإتاحة فرص تدريبية.</div></div></div>
+          <div class="partner-card"><div class="p-icon">🎓</div><div><div class="p-title">شراكة أكاديمية</div><div class="p-desc">أعضاء هيئة تدريس وباحثون يرغبون في دعم مبادرات النادي وتوجيه الطلاب.</div></div></div>
         </div>
       </div>
       <div>
         <div class="partner-cta">
-          <div style="font-size:3rem;margin-bottom:1rem;">🤝</div>
+          <div style="font-size:2.8rem;margin-bottom:.9rem;">🤝</div>
           <h3>تواصل معنا لشراكة مثمرة</h3>
-          <p>نحن نؤمن أن بناء الجيل القادم يحتاج تعاوناً حقيقياً بين الجامعة، المتخصصين، والقطاع الخاص. تواصل معنا لنبني معاً.</p>
-          <a href="/cdn-cgi/l/email-protection#087b3a3d38383a3c38383c487b6d7d266d6c7d267b69377b7d6a626d6b7c35d0bcd0b9d0afd18bd0a128d18dd0b128d18ed0afd0a7d18228d0afd18cd0a7d0b9d180d18ed0ba" class="btn btn-primary">راسلنا للشراكة</a>
-          <p style="font-size:.75rem;color:var(--muted);margin-top:1rem;">أو تواصل مباشرة مع رئيسة النادي شذا عبدالعزيز</p>
+          <p>نؤمن أن بناء الجيل القادم يحتاج تعاوناً حقيقياً بين الجامعة والمتخصصين والقطاع الخاص.</p>
+          <button onclick="var e=atob('czI1MDAyNDAwNEBzZXUuZWR1LnNh');window.location='mailto:'+e+'?subject=شراكة مع نادي الدرونز';" class="btn btn-primary">راسلنا للشراكة</button>
+          <p style="font-size:.74rem;color:var(--muted);margin-top:.9rem;">تواصل مع رئيسة النادي شذا عبدالعزيز</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- NEWSLETTER -->
+<section id="newsletter">
+  <div class="container">
+    <div class="reveal">
+      <div class="section-label">التواصل المعرفي</div>
+      <h2 class="section-title">النشرات الأسبوعية</h2>
+      <div class="divider"></div>
+    </div>
+    <div class="nl-grid reveal">
+      <div>
+        <p class="section-desc" style="margin-bottom:1.3rem;">نشرات توعوية أسبوعية عبر منصات الجامعة تغطي أحدث تطبيقات الدرونز والتقنيات الناشئة.</p>
+        <div class="nl-card">
+          <div class="nl-header"><div class="nl-icon">📡</div><div class="nl-title">نشرة هذا الأسبوع</div></div>
+          <div class="nl-body">قريباً — سيتم إطلاق النشرة الأسبوعية الرسمية. تابع بريدك الجامعي! <div class="nl-pill">⏳ قريباً</div></div>
+        </div>
+      </div>
+      <div>
+        <div class="nl-card">
+          <div class="nl-header"><div class="nl-icon">📋</div><div class="nl-title">موضوعات نشراتنا السابقة</div></div>
+          <div class="nl-body"><strong>رحلة في تاريخ الدرونز</strong> — من البدايات العسكرية إلى التطبيقات المدنية.<br><br><strong>الذكاء الاصطناعي والدرونز</strong> — كيف تحولت إلى عقول طائرة ذاتية القرار.<br><br><strong>أجنحة رؤية 2030</strong> — دور الدرونز في تحقيق ريادة المملكة.</div>
+        </div>
+        <div class="nl-card">
+          <div class="nl-header"><div class="nl-icon">📊</div><div class="nl-title">تقييم الفعاليات</div></div>
+          <div class="nl-body">شارك رأيك في فعالياتنا وساعدنا على التطوير المستمر.<br><br><a href="https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=OnYAH4cfO0e7obbHRq8D5HEHLBJjMttNu29PKxLdw3tUQjJKTElSNEVGVThITTNENzhWNENOUTEyWi4u" target="_blank" class="btn btn-outline btn-sm" style="margin-top:.5rem;">استبيان قياس الرضا</a></div>
         </div>
       </div>
     </div>
@@ -639,27 +629,86 @@
     </div>
     <div class="contact-grid reveal">
       <div>
-        <div class="contact-item"><div class="ci-icon">📍</div><div><div class="ci-label">المقر الرئيسي</div><div class="ci-val">الجامعة السعودية الإلكترونية — الرياض</div><div class="ci-note">⏳ موقع المقر داخل الجامعة قيد التحديد</div></div></div>
-        <div class="contact-item"><div class="ci-icon">✉️</div><div><div class="ci-label">البريد الرسمي للنادي</div><div class="ci-val">قيد الاعتماد من الكلية</div><div class="ci-note">⏳ سيتم الإعلان عنه قريباً</div></div></div>
-        <div class="contact-item"><div class="ci-icon">🕐</div><div><div class="ci-label">اجتماعات النادي</div><div class="ci-val">يوم الاثنين — 11:00 صباحاً</div></div></div>
-        <div class="contact-item"><div class="ci-icon">🏫</div><div><div class="ci-label">الفروع النشطة</div><div class="ci-val">الرياض · الدمام</div><div class="ci-note">🌐 النادي متاح لجميع فروع الجامعة في المملكة</div></div></div>
-        <div class="contact-item"><div class="ci-icon">🎓</div><div><div class="ci-label">الكلية</div><div class="ci-val">كلية الحوسبة والمعلوماتية</div></div></div>
+        <div class="ci"><div class="ci-icon">📍</div><div><div class="ci-label">المقر الرئيسي</div><div class="ci-val">الجامعة السعودية الإلكترونية — الرياض</div><div class="ci-note">⏳ موقع المقر داخل الجامعة قيد التحديد</div></div></div>
+        <div class="ci"><div class="ci-icon">✉️</div><div><div class="ci-label">البريد الرسمي للنادي</div><div class="ci-val">قيد الاعتماد من الكلية</div><div class="ci-note">⏳ سيتم الإعلان عنه قريباً</div></div></div>
+        <div class="ci"><div class="ci-icon">🕐</div><div><div class="ci-label">اجتماعات النادي</div><div class="ci-val">يوم الاثنين — 11:00 صباحاً</div></div></div>
+        <div class="ci"><div class="ci-icon">🏫</div><div><div class="ci-label">الفروع النشطة</div><div class="ci-val">الرياض · الدمام</div><div class="ci-note">🌐 النادي متاح لجميع فروع الجامعة في المملكة</div></div></div>
+        <div class="ci"><div class="ci-icon">🎓</div><div><div class="ci-label">الكلية</div><div class="ci-val">كلية الحوسبة والمعلوماتية</div></div></div>
       </div>
       <div>
-        <p style="font-size:.86rem;color:var(--muted);margin-bottom:1rem;line-height:1.7;">تواصل مباشرة مع قيادة النادي عبر البريد الجامعي:</p>
+        <p style="font-size:.85rem;color:var(--muted);margin-bottom:1rem;line-height:1.7;">تواصل مع قيادة النادي عبر البريد الجامعي:</p>
         <div class="tm"><div class="tm-av">ش</div><div><div class="tm-name">شذا عبدالعزيز</div><div class="tm-role">رئيسة ومؤسسة النادي</div><div class="tm-email"><span class="obf-email" data-e="czI1MDAyNDAwNEBzZXUuZWR1LnNh"></span></div></div></div>
         <div class="tm"><div class="tm-av">أ</div><div><div class="tm-name">أمل القحطاني</div><div class="tm-role">نائب رئيس النادي</div><div class="tm-email"><span class="obf-email" data-e="czI0MDA1NjA2OEBzZXUuZWR1LnNh"></span></div></div></div>
         <div class="tm"><div class="tm-av">ل</div><div><div class="tm-name">لينا الشريف</div><div class="tm-role">مؤسسة ونائب رئيس النادي</div><div class="tm-email"><span class="obf-email" data-e="czIzMDA1MjE5N0BzZXUuZWR1LnNh"></span></div></div></div>
-        <div style="margin-top:1rem;padding:1rem;background:var(--card);border:1px solid var(--border);border-radius:12px;font-size:.82rem;color:var(--muted);line-height:1.7;">
-          📋 <strong style="color:var(--text);">تقييم فعالياتنا؟</strong><br>
-          نقدِّر رأيك — <a href="https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=OnYAH4cfO0e7obbHRq8D5HEHLBJjMttNu29PKxLdw3tUQjJKTElSNEVGVThITTNENzhWNENOUTEyWi4u" target="_blank" style="color:var(--accent);">استبيان قياس الرضا العام</a>
-        </div>
       </div>
     </div>
   </div>
 </section>
 
 <footer>
-  <div style="margin-bottom:.5rem;"><span style="font-family:'Rajdhani',sans-serif;font-size:1.1rem;color:var(--accent);letter-spacing:2px;">DRONE CLUB</span></div>
+  <div style="margin-bottom:.4rem;"><span style="font-family:'Rajdhani',sans-serif;font-size:1.1rem;color:var(--accent);letter-spacing:2px;">DRONE CLUB</span></div>
   <p>نحن لا نحلِّق فقط بالدرونز، بل نحلِّق بأفكارنا وطموحاتنا ومكانة جامعتنا</p>
-  <p style="margin
+  <p style="margin-top:.4rem;">الجامعة السعودية الإلكترونية · كلية الحوسبة والمعلوماتية · <span>2026</span></p>
+</footer>
+
+<script>
+  // ── Email obfuscation decoder ──
+  document.querySelectorAll('.obf-email').forEach(function(el) {
+    try {
+      var decoded = atob(el.getAttribute('data-e'));
+      var link = document.createElement('a');
+      link.href = 'mailto:' + decoded;
+      link.textContent = decoded;
+      link.style.color = 'var(--muted)';
+      link.style.fontSize = 'inherit';
+      link.style.textDecoration = 'none';
+      el.appendChild(link);
+    } catch(e) {}
+  });
+
+  // ── Safari-compatible scroll reveal ──
+  var allReveals = document.querySelectorAll('.reveal');
+
+  function checkReveals() {
+    var windowH = window.innerHeight || document.documentElement.clientHeight;
+    for (var i = 0; i < allReveals.length; i++) {
+      var el = allReveals[i];
+      if (el.classList.contains('visible')) continue;
+      var rect = el.getBoundingClientRect();
+      if (rect.top < windowH * 0.93) {
+        el.classList.add('visible');
+      }
+    }
+  }
+
+  // Run on load
+  checkReveals();
+
+  // Run on scroll
+  window.addEventListener('scroll', checkReveals, { passive: true });
+
+  // Run after fonts load (Safari fix)
+  window.addEventListener('load', checkReveals);
+
+  // Failsafe: show everything after 1 second
+  setTimeout(function() {
+    for (var i = 0; i < allReveals.length; i++) {
+      allReveals[i].classList.add('visible');
+    }
+  }, 1000);
+
+  // ── Active nav link ──
+  var secs = document.querySelectorAll('section[id]');
+  var navAs = document.querySelectorAll('.nav-links a');
+  window.addEventListener('scroll', function() {
+    var cur = '';
+    secs.forEach(function(s) {
+      if (window.scrollY >= s.offsetTop - 130) cur = s.id;
+    });
+    navAs.forEach(function(a) {
+      a.style.color = a.getAttribute('href') === '#' + cur ? 'var(--accent)' : '';
+    });
+  }, { passive: true });
+</script>
+</body>
+</html>
